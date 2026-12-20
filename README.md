@@ -1,7 +1,9 @@
 # Bellworn · Test
 
-[Play the Bellhaven city build](https://cehinds.github.io/Bellworn-Web/test/?build=a18f160cbda96fce0ca2) · [Launcher](https://cehinds.github.io/Bellworn-Web/) · [Windows and offline Web downloads](https://github.com/cehinds/Bellworn-Test/releases/tag/test-0.1.9.102-529-a18f160cbd)
+[Play Bellhaven](https://cehinds.github.io/Bellworn-Web/test/?build=77c0a5204b5474f7cc47) · [Launcher and downloads](https://cehinds.github.io/Bellworn-Web/)
 
-Start a new journey in an unused slot. Speak to the guild steward for your map and room key, then try the noticeboard. Browser play stays at the existing launcher address so you can still find your saves.
+Walk out of the guild and leave Bellhaven immediately, or speak to the steward when you are ready. The reading table on the left has free road maps. The inn has spare copies, and the market scribe sells them.
 
-Build 0.1.9.102 #529 · a18f160cbda96fce0ca2
+Select a camera distance under Controls & readability. Existing journeys keep their town plans. A new slot uses the latest streets.
+
+Build 0.1.9.104 #531 · 77c0a5204b5474f7cc47

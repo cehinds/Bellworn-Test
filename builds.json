@@ -1,12 +1,24 @@
 {
   "builds": [
     {
-      "version": "0.1.9.102",
-      "lifetimeBuild": 529,
-      "branch": "feature/bellhaven-lit-hall",
-      "id": "a18f160cbda96fce0ca2",
+      "channel": "test",
+      "source": "5e3ad090bfd82aeb5af1e47c49bdf2e1170a6673",
+      "branch": "dev",
+      "version": "0.1.9.104",
+      "lifetimeBuild": 531,
+      "id": "77c0a5204b5474f7cc47",
+      "staged": "2026-12-20T09:36:34.251Z",
+      "downloads": [],
+      "milestone": "Bellhaven · the roads are open",
+      "whereToLook": "Leave town from the start. Free maps are on the guild’s left table and at the inn. Settings includes four zoom levels."
+    },
+    {
       "channel": "test",
       "source": "a1decd7a2e4ea91a6c7523b1a5356140920c48fa",
+      "branch": "feature/bellhaven-lit-hall",
+      "version": "0.1.9.102",
+      "lifetimeBuild": 529,
+      "id": "a18f160cbda96fce0ca2",
       "milestone": "Bellhaven streets and guild playtest",
       "staged": "2026-12-20T07:58:20.195Z",
       "downloadRepo": "Bellworn-Test",
@@ -19,7 +31,8 @@
       "installerBytes": 634641206,
       "installerSha256": "93a0495c3da4f95c51942a697104420cf70724a546a91e39687e34c4253c792b",
       "zipBytes": 599048827,
-      "zipSha256": "c026b5b654f3ccea1354fd1207d6f5f5af06eb23c12588d1361fd0eb02a1002d"
+      "zipSha256": "c026b5b654f3ccea1354fd1207d6f5f5af06eb23c12588d1361fd0eb02a1002d",
+      "whereToLook": "Use a new slot on this older build. If a journey looks unavailable, keep it and open it in the latest build."
     }
   ]
 }
