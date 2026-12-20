@@ -89,7 +89,10 @@
     "dbf5bb5de26cf0d7f7f80b850e9e436ce4de7809e7a130c18149955a9a8599ed"
   ],
   "staged": "2026-12-20T09:36:34.251Z",
-  "downloads": [],
+  "downloads": [
+    "installer",
+    "zip"
+  ],
   "milestone": "Bellhaven · the roads are open",
   "whereToLook": "Leave town from the start. Free maps are on the guild’s left table and at the inn. Settings includes four zoom levels.",
   "transport": {
@@ -339,5 +342,12 @@
         "shared": false
       }
     ]
-  }
+  },
+  "downloadRepo": "Bellworn-Test",
+  "downloadTag": "test-0.1.9.104-531-77c0a5204b",
+  "downloadVersion": "0.1.9.104 #531",
+  "installerBytes": 635861918,
+  "installerSha256": "aa9347f3a70fc70e2ff98ede06686ee61a4301a8382cf7ffb708cdb4e197b038",
+  "zipBytes": 600979468,
+  "zipSha256": "5ec6a6ec64377722d69a9879e7641290c7e9ac7e84b7f2c865007a926b8ffcff"
 }
