@@ -1,0 +1,25 @@
+{
+  "builds": [
+    {
+      "version": "0.1.9.102",
+      "lifetimeBuild": 529,
+      "branch": "feature/bellhaven-lit-hall",
+      "id": "a18f160cbda96fce0ca2",
+      "channel": "test",
+      "source": "a1decd7a2e4ea91a6c7523b1a5356140920c48fa",
+      "milestone": "Bellhaven streets and guild playtest",
+      "staged": "2026-12-20T07:58:20.195Z",
+      "downloadRepo": "Bellworn-Test",
+      "downloadTag": "test-0.1.9.102-529-a18f160cbd",
+      "downloads": [
+        "installer",
+        "zip"
+      ],
+      "downloadVersion": "0.1.9.102 #529",
+      "installerBytes": 634641206,
+      "installerSha256": "93a0495c3da4f95c51942a697104420cf70724a546a91e39687e34c4253c792b",
+      "zipBytes": 599048827,
+      "zipSha256": "c026b5b654f3ccea1354fd1207d6f5f5af06eb23c12588d1361fd0eb02a1002d"
+    }
+  ]
+}
